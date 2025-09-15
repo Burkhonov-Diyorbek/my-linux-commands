@@ -1,0 +1,24 @@
+cd to change directory, e.g. cd /d/Projects/
+
+cd ..  go one directory back
+
+ls -la to print the list of files & folder in the current directory
+
+pwd print working directory
+
+rm -rf /d/Projects/introduction/package.json```` to remove the package.json file
+
+now git commands -> do it after you enter the Projects folder
+
+git clone <ssh-url>
+cd <your-repository-name>
+code .
+do your changes & run the tests after your code passes all the tests, now you can add your changes
+
+git add Diyorbek/hello.js
+now can you can commit your changes
+
+git commit -m "your comment"
+them push your changes
+
+git push```
